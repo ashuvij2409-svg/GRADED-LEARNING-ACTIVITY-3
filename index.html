@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Connect Three Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Connect Three</h1>
+        <p>Connect three discs to win!</p>
+        <h2 id="message">Red Player's Turn</h2>
+        <div class="players">
+            <div>🔴 Player 1</div>
+            <div>🟡 Player 2</div>
+        </div>
+        <div class="board" id="board">
+            <button class="column" data-col="0">Drop</button>
+            <button class="column" data-col="1">Drop</button>
+            <button class="column" data-col="2">Drop</button>
+        </div>
+        <button id="restart">Restart Game</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<!--MDN Web Docs. (n.d.).
+ HTML button element. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button -->
+<!--MDN Web Docs. (n.d.). Document: createElement() method.
+ https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement -->
+<!--MDN Web Docs. (n.d.). EventTarget: addEventListener() method. 
+https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener -->

@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17152B, #30204F);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+.game-container {
+    margin: 30px auto;
+    padding: 25px;
+    max-width: 400px;
+    background-color: #211B3C;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #8054E9;
+}
+h1 {
+    color: #B9A8FF;
+    letter-spacing: 3px;
+}
+.players {
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+#message {
+    color: #49D9FF;
+}
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background-color: #332B57;
+    padding: 12px;
+    border-radius: 15px;
+}
+.column {
+    background-color: #514477;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.column:hover {
+    background-color: #8054E9;
+}
+.cell {
+    width: 100%;
+    aspect-ratio: 1;
+    background-color: #17152B;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    font-weight: bold;
+}
+.x {
+    color: #FF5A91;
+    text-shadow: 0 0 15px #FF5A91;
+}
+.o {
+    color: #49D9FF;
+    text-shadow: 0 0 15px #49D9FF;
+}
+#restart {
+    margin-top: 25px;
+    padding: 14px 30px;
+    background-color: #8054E9;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#restart:hover {
+    background-color: #A17BFF;
+    transform: scale(1.05);
+}
+@media (max-width: 450px) {
+    .game-container {
+        padding: 15px;
+    }
+    .cell {
+        font-size: 35px;
+    }
+}
+@keyframes fallDown {
+    0% {
+        transform: translateY(-350px);
+        opacity: 0.3;
+    }
+    70% {
+        transform: translateY(8px);
+        opacity: 1;
+    }
+    85% {
+        transform: translateY(-4px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+.cell.fall {
+    animation: fallDown 0.45s ease-in;
+}
